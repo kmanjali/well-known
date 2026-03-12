@@ -1,0 +1,22 @@
+.sidebar-content, body[data-theme=dark] .sidebar-content {
+    background: #25a25a;
+}
+.sidebar-link, a.sidebar-link {
+    background: #25a25a;
+	color: rgba(255,255,255,0.7);
+}
+.sidebar-item.active .sidebar-link:hover, .sidebar-item.active>.sidebar-link {
+    background: linear-gradient(90deg,rgba(255,255,255,.1),rgba(255,255,255,.0875) 50%,transparent);
+    border-left-color: #fff;
+    color: #e9ecef;
+}
+.sidebar-dropdown .sidebar-link{
+	color: rgba(255,255,255,0.7);
+}
+.sidebar-dropdown .sidebar-item.active .sidebar-link {
+    color: #fff;
+}
+.sidebar-link:hover {
+    background: transparent;
+    color: #fff!important;
+}
